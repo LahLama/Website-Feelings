@@ -1,0 +1,100 @@
+*
+{
+    font-family: "Pangolin", cursive;
+}
+
+
+body
+{
+    display: inline;
+    justify-content: center;
+    margin: 0px;
+    background-color: beige;
+}
+
+
+
+header
+{
+    display: flex;
+    justify-content: center;
+    margin:0px;
+}
+/* Tables */
+table
+{
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+
+#emotionTable tr th
+{
+    padding: 12px;
+    background: #94939373;
+    border: #ffffff00 solid 6px;
+    border-radius: 24px;
+    width: 100px;
+    height: 100px;
+    margin: 12px
+}
+
+#emotionTable th img{
+    width: 75px;
+    height:  75px;
+    
+}
+#emotionTable tr th:hover
+{
+    background-color: #6b696973;
+    border-color: white;
+}
+
+.selectedEmotion {
+    background-color: #ebebeb ;
+}
+/* ------ */
+
+/* Writing area */
+
+#reflectionArea , td, th
+{
+   padding: 12px;
+   padding-bottom: 0;
+}
+
+textarea {
+    width: 300px;         
+    height: 100px;
+    padding: 12px;
+    border-radius: 24px;
+    border-bottom: blue solid 6px;
+    border-right: blue solid 6px;
+    background-color: #bab7b7 ;
+    
+}
+/* ------------ */
+
+footer
+{
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+
+#saveButton{
+        display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+
+button
+{
+    font-size: larger;
+    margin: 45px;
+    padding: 24px;
+    border-radius: 24px;
+    border-bottom: blue solid 6px;
+    border-right: blue solid 6px;
+}
+

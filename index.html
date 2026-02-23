@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./CSS/index.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+    <!-- --------------- -->
+
+    <!-- JavaScripts -->
+        <script src="./JS/index.js" defer></script>
+    <!--  -->
+</head>
+<body>
+
+   <header>
+        <h1>How I feel today?</h1>
+</header>
+
+<!-- How do i do this with out a table?? -->
+    <main>
+    <table id="emotionTable">
+     <tr>
+        <th class="emotions-yellow" >
+            Happy <br>
+            <img src="./Assests/images/happy.png" alt="">
+        </th>
+
+        <th class="emotions-burlywood" >
+            Confident<br>
+            <img src="./Assests/images/confident.png" alt="">
+        </th>
+        
+        <th class="emotions-coral">
+            Playful<br>
+            <img src="./Assests/images/playful.png" alt="">
+        </th>
+        
+        <th  class="emotions-orange" >
+            Embarrassed<br>
+            <img src="./Assests/images/embarressed.png" alt="">
+        </th>
+        
+        <th class="emotions-red">
+            Angry<br>
+            <img src="./Assests/images/angry.png" alt="">
+        </th>
+        
+        <th class="emotions-cyan">
+            Scared<br>
+            <img src="./Assests/images/scared.png" alt="">
+        </th>
+        
+        <th class="emotions-blue">
+            Sad<br>
+            <img src="./Assests/images/sad.png" alt="">
+        </th>
+    </tr>
+    </table>
+
+
+    <div id="reflectionArea">
+        <table>
+            <tr>
+                <th>What made you feel this way?</th>
+                <th>What do you wish for tomorrow?</th>
+            </tr>
+
+            <tr>
+                <td><textarea name="feeling" id="userFeeling"></textarea></td>
+                <td><textarea name="wishes" id="userWish"></textarea></td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="saveButton">
+        <button onclick="saveEmotion()">
+            Save for today
+        </button>
+    </div>
+
+
+    </main>
+
+    <footer>
+        <section id="footerDetails">
+            <p>Made by James Ihlenfeldt / 14 Feb 2026 / Inspiration: 
+                <a href="https://www.instagram.com/p/DGc3km5I34x/" target="_blank" rel="noopener">
+                    @b.telgeuse
+                </a> on Instagram </p>
+        </section>
+    </footer>
+
+    
+</body>
+</html>
